@@ -24,15 +24,16 @@ Password for all demo accounts: `<Testuser@1234>`
 
 | Login | Report with photo | AI assessment |
 | --- | --- | --- |
-| ![login](docs/screenshots/01-login.jpg) | ![report](docs/screenshots/02-report-form.jpg) | ![ai](docs/screenshots/03-ai-result.jpg) |
+| ![login](docs/screenshots/01-login.JPG) | ![report](docs/screenshots/02-report-form.JPG) | ![ai](docs/screenshots/03-ai-result.JPG) |
 
 | Report details | Responder dashboard | Admin dashboard |
 | --- | --- | --- |
-| ![details](docs/screenshots/04-report-details.jpg) | ![responder](docs/screenshots/05-responder-dashboard.jpg) | ![admin](docs/screenshots/09-admin-dashboard.jpg) |
+| ![details](docs/screenshots/04-report-details.JPG) | ![responder](docs/screenshots/05-responder-dashboard.JPG) | ![admin](docs/screenshots/09-admin-dashboard.JPG) |
 
 | Live map | Incident page | Worker tasks |
 | --- | --- | --- |
-| ![map](docs/screenshots/06-map.jpg) | ![incident](docs/screenshots/07-incident-page.jpg) | ![worker](docs/screenshots/08-Worker%20task.jpg) |
+| ![map](docs/screenshots/06-map.JPG) | ![incident](docs/screenshots/07-incident-page.JPG) | ![worker](docs/screenshots/08-Worker-task.JPG) |
+
 
 ## Features
 
