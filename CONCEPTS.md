@@ -1289,3 +1289,25 @@ ResQ AI runs on the internet: a Dockerised Django API behind HTTPS, a managed My
 
 
 
+### Day 15: what the live acceptance test taught me
+- A smoke script run against the live URL proves the deployment end to end: server wake-up, AI triage, Cloudinary photo storage, the role rules, the history, HTTPS redirect, HSTS, the admin stylesheet and CORS.
+- Environment variables are per terminal window. A script that reads them stops with a clear message when they are missing.
+- `Read-Host` types a secret into a variable without leaving it in the command history.
+- Resume claims must survive questions. "Live GPS" became "browser geolocation", and "AI triage" became "explainable rule-based triage", because I can defend those words.
+- Numbers (tests, coverage) and links make a bullet believable.
+- Remember: *only claim what I can explain in an interview.*
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
