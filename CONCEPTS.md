@@ -1301,6 +1301,16 @@ ResQ AI runs on the internet: a Dockerised Django API behind HTTPS, a managed My
 
 
 
+### Day 15 final: finishing
+- A linter that prints nothing is the good result. Lint reads code without running it.
+- Quality gate before every push: backend check and tests, frontend lint, test and build.
+- CI repeats that gate on a clean machine and shows a green tick, so the result doesn't depend on my laptop.
+- The `npm notice` about a new npm version is information, not an error.
+- Remember: *green on my laptop, green in CI, then ship.*
+
+
+
+
 
 
 

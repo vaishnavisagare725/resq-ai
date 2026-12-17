@@ -11,7 +11,7 @@ AI-assisted emergency reporting and response platform. A citizen reports an inci
 
 ## Try it: demo accounts
 
-Password for all demo accounts: `<Testuser@1234>`
+Password for all demo accounts: `Testuser@1234`
 
 | Username | Role | What to try |
 |---|---|---|
