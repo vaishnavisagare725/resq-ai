@@ -73,11 +73,13 @@ TEMPLATES = [
 WSGI_APPLICATION = 'config.wsgi.application'
 
 # ---- Database: MySQL. A managed database needs TLS, so the CA certificate path is optional ----
-DB_SSL_CA = os.getenv('DB_SSL_CA')
+DB_SSL_CA = os.getenv('DB_SSL_CA')       # path to the CA certificate (managed databases need TLS)
+DB_SSL_MODE = os.getenv('DB_SSL_MODE')   # optional, for example VERIFY_IDENTITY (TiDB Cloud)
 
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.mysql',
+        # MySQL by default. Set DB_ENGINE=django_tidb to use TiDB Cloud.
+        'ENGINE': os.getenv('DB_ENGINE', 'django.db.backends.mysql'),
         'NAME': os.getenv('DB_NAME'),
         'USER': os.getenv('DB_USER'),
         'PASSWORD': os.getenv('DB_PASSWORD'),
@@ -86,6 +88,7 @@ DATABASES = {
         'OPTIONS': {
             'charset': 'utf8mb4',
             **({'ssl': {'ca': DB_SSL_CA}} if DB_SSL_CA else {}),
+            **({'ssl_mode': DB_SSL_MODE} if DB_SSL_MODE else {}),
         },
         'CONN_MAX_AGE': 60,          # reuse a connection for a minute
         'CONN_HEALTH_CHECKS': True,  # test a reused connection first, because a cloud database drops idle ones
