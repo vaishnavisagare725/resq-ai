@@ -25,7 +25,6 @@ print(f'port     : {port}')
 print(f'user     : {user!r}')
 print(f'database : {name!r}')
 print(f'password : {len(password)} characters')
-print(f'           starts with AVNS_      = {password.startswith("AVNS_")}')
 print(f'           spaces at the ends     = {password != password.strip()}')
 print(f'           non-ASCII characters   = {sum(ord(c) > 127 for c in password)}')
 
